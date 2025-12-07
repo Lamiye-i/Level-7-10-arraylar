@@ -1,0 +1,11 @@
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+int sumBetween(vector<int> A, int b, int c) {
+    int s = 0;
+    for (int x : A)
+        if (x > b && x < c) s += x;
+    return s;
+}
+

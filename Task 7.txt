@@ -1,0 +1,10 @@
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+void squareMatch(vector<int> X, vector<int> Y) {
+    for (int i = 0; i < X.size(); i++) {
+        if (X[i] == Y[i] * Y[i])
+            cout << "Sert duz gelen indeks: " << i << endl;
+    }
+}

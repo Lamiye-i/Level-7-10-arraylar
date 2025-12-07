@@ -1,0 +1,20 @@
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+void means20(vector<double> a) {
+    double sum = 0;
+    for (int i = 0; i < 10; i++)
+        sum += a[i];
+
+    double arith = sum / 10.0;
+
+    double product = 1;
+    for (int i = 10; i < 20; i++)
+        product *= a[i];
+
+    double geom = pow(product, 1.0 / 10.0);
+
+    cout << "Ededi ortasi: " << arith << endl;
+    cout << "Hendesi ortasi: " << geom << endl;
+}

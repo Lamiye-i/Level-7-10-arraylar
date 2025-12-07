@@ -1,0 +1,18 @@
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+vector<int> insertBetween(vector<int> A, vector<int> B, int k) {
+    vector<int> result;
+
+    for (int i = 0; i <= k; i++)
+        result.push_back(A[i]);
+
+    for (int x : B)
+        result.push_back(x);
+
+    for (int i = k + 1; i < A.size(); i++)
+        result.push_back(A[i]);
+
+    return result;
+}

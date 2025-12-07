@@ -1,0 +1,12 @@
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+int smallestPositive(vector<int> a) {
+    int mn = 999999;
+    for (int x : a) {
+        if (x > 0 && x < mn)
+            mn = x;
+    }
+    return mn;
+}

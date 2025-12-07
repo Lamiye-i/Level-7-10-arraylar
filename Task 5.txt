@@ -1,0 +1,17 @@
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+void swapMax(vector<int>& A, vector<int>& B) {
+    int ia = 0, ib = 0;
+
+    for (int i = 1; i < A.size(); i++)
+        if (A[i] > A[ia]) ia = i;
+
+    for (int i = 1; i < B.size(); i++)
+        if (B[i] > B[ib]) ib = i;
+
+    int t = A[ia];
+    A[ia] = B[ib];
+    B[ib] = t;
+}
